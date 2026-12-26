@@ -20,10 +20,9 @@
 
     <rect x="38.00" y="42.00" width="92.00" height="92.00"
       rx="26.22" fill="#FFFFFF" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.6"/>
-    <g transform="translate(25.120,29.120) scale(1.09037)">
-      <path d="M31,38 H74 M66.5,31 L75,38 L66.5,45" fill="none" stroke="#FFFFFF" stroke-width="5.40" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M31,54 L77,54" fill="none" stroke="#FFFFFF" stroke-width="5.40" stroke-linecap="round"/>
-      <path d="M77,70 H34 M41.5,63 L33,70 L41.5,77" fill="none" stroke="#FFFFFF" stroke-width="5.40" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(41.3,51.3) scale(1.185)">
+      <path d="M9,53 L31,16 Q36,9 41,16 L63,53 L50,53 L36,27 L21,53 Z" fill="#D6E4FF"/>
+      <path d="M26,53 L36,35 L46,53 Z" fill="#8FADFF"/>
     </g>
 
   <g fill="#FFFFFF">
