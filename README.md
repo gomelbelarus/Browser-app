@@ -31,4 +31,4 @@
 
 ## Обновления
 
-Новые версии публикуются в [Releases](https://github.com/gomelbelarus/Browser-app/releases) этого репозитория. Приложение само предложит обновление не чаще раза в час.
+Новые версии публикуются в [Releases](https://github.com/gomelbelarus/Browser-app/releases) этого репозитория. Приложение само предложит обновление при каждом запуске.
